@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <script src="index.js"></script>
+    </head>
+    <body>
+        <h1>Phone Book</h1>
+        <form>
+            Name:    <input type="text" name="fname"  value=""/>
+            Surname: <input type="text" name="sname"  value=""/>
+            Family:  <input type="text" name="tname"  value=""/>
+            Phone:   <input type="text" name="phone" value=""/>
+            <input type="button" id="create_button" value="Create"/>
+            <br/>
+            Phone: <input type="text" name="del_phone" value=""/>
+            <input type="button" id="delete_button" value="Delete"/>
+            <input type="button" id="edit_button" value="Edit"/>
+            <ul id="read">
+            </ul>
+        </form>
+        <div id="edit" style="visibility:hidden">
+            <form>
+                <input type="hidden" name="editId" value="" />
+                Name:    <input type="text" name="fname"  value=""/>
+                Surname: <input type="text" name="sname"  value=""/>
+                Family:  <input type="text" name="tname"  value=""/>
+                Phone:   <input type="text" name="phone" value=""/>
+                <input type="button" id="save_button" value="Save"/>
+            </form>
+        </div>
+    </body>
+</html>
